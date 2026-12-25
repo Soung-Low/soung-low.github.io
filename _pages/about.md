@@ -8,7 +8,7 @@ subtitle:
 
 profile:
   align: top
-  image: prof_pic.jpg
+  image: prof_pic.jpeg
   image_circular: true # crops the image to make it circular
 #  address: > 
 # <p>London, UK</p>
